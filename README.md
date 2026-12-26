@@ -1,34 +1,7 @@
 <div align="center">
-
-# 🌸 PLAYER PROFILE
-
-### Curiosity takes me places. Code makes it possible.
-
-*A developer exploring new worlds, building things, and learning along the way.*
-
+  <img src="./assets/cherry-grove.svg" width="100%" alt="Pixel-art cherry grove with the tagline: Curiosity takes me places. Code makes it possible." />
 </div>
 
----
-
 <div align="center">
-
-## 🌿 PLAYER INFORMATION
-
-| ATTRIBUTE | DETAILS |
-|:---|:---|
-| **Player** | water-melon-ai |
-| **Class** | Full-Stack Developer |
-| **Current World** | Building Batikh |
-| **Main Interests** | Software, AI, Exploration |
-| **Current Quest** | Learning and building new things |
-| **Status** | 🟢 Online and exploring |
-
-</div>
-
----
-
-<div align="center">
-
-*More of this world is yet to be discovered...*
-
+  <img src="./assets/player-profile.svg" width="88%" alt="Player profile card for water-melon-ai, full-stack developer, currently building Batikh." />
 </div>
